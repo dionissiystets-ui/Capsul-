@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Capsule Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@300;500&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress"></div>
+
+  <header>
+    <div class="wrap header-inner">
+      <a class="logo" href="index.html">CAPSULE<br>STUDIO</a>
+
+      <nav id="mainNav" aria-label="Головна навігація">
+        <a href="index.html" class="active">Головна</a>
+        <a href="#looks">Образи</a>
+        <a href="constructor.html">Конструктор</a>
+        <a href="#about">Про нас</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-pill theme-toggle"
+          id="themeToggle"
+          aria-label="Перемкнути тему"
+          title="Світла / Темна тема"
+        >◐</button>
+        <button type="button" class="lang-pill lang-switch" aria-label="Switch language">Укр</button>
+        <button type="button" class="profile-btn profile-open" aria-label="Профіль" aria-expanded="false">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="8" r="4"/>
+            <path d="M4 20c0-4 3.6-6 8-6s8 2 8 6"/>
+          </svg>
+        </button>
+        <button type="button" class="burger" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img
+        class="hero-bg"
+        src="img/photo_2026-10-29_13-37-17.jpg"
+        alt="Капсульний образ Capsule Studio"
+      >
+      <div class="hero-text">
+        <h1>Твій вишуканий гардероб</h1>
+        <p>
+          Створюй бездоганні образи у стилі smart-casual та quiet luxury.
+          Легко міксуй, плануй та керуй своєю базою на кожен день.
+        </p>
+        <a class="btn" href="constructor.html">Створити образ</a>
+      </div>
+    </section>
+
+    <section class="build light" id="looks">
+      <div class="wrap build-grid">
+        <div class="reveal">
+          <div class="build-head">
+            <h2>Створи свій<br>фірмовий стиль.</h2>
+            <p class="build-sub">Продуманий гардероб, створений для легкості та розрахований на роки, а не на один сезон.</p>
+          </div>
+
+          <div class="filters" aria-label="Фільтр категорій"></div>
+
+          <div class="gallery">
+            <figure data-cat="Верх" data-name="Поло коричневе">
+              <img src="img/Поло коричневе.jpg" alt="Поло коричневе">
+            </figure>
+            <figure data-cat="Взуття" data-name="Коричневі лофери">
+              <img src="img/коричневі лофери.jpg" alt="Коричневі лофери">
+            </figure>
+            <figure data-cat="Низ" data-name="Білі штани">
+              <img src="img/Білі штани.jpg" alt="Білі штани">
+            </figure>
+            <figure data-cat="Низ" data-name="Коричневі штани">
+              <img src="img/Коричневі штани.jpg" alt="Коричневі штани">
+            </figure>
+            <figure data-cat="Взуття" data-name="Кросівки бежеві">
+              <img src="img/кросовки .jpg" alt="Кросівки бежеві">
+            </figure>
+            <figure data-cat="Аксесуари" data-name="Часи чорні">
+              <img src="img/Часи чорнііі.jpg" alt="Часи чорні">
+            </figure>
+          </div>
+        </div>
+
+        <aside class="panel reveal">
+          <div class="panel-top">
+            <div>
+              <span class="panel-eyebrow">Ваш продуманий вибір</span>
+              <h2>МІЙ ОБРАЗ</h2>
+            </div>
+            <span class="panel-badge" id="picked-count">0/10 Обрано</span>
+          </div>
+          <div class="planner-head">
+            <h3>Планер на тиждень</h3>
+            <span>Тиждень 18 · Весна</span>
+          </div>
+          <div class="week"></div>
+          <div class="panel-foot">
+            <span id="left-days">Ще 7 днів без образу</span>
+            <button type="button" class="clear">Очистити капсулу</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="auth" id="auth">
+      <div class="wrap auth-grid">
+        <div class="reveal">
+          <h2>Твій вибір,<br><em>збережений.</em></h2>
+          <p>Увійди, щоб зберігати свої образи.</p>
+        </div>
+
+        <form class="reveal">
+          <div class="tabs">
+            <button type="button">Увійти</button>
+            <button type="button" class="on">Реєстрація</button>
+          </div>
+          <input class="name" type="text" placeholder="Ім’я" required>
+          <input type="email" placeholder="Email" required>
+          <input type="password" placeholder="Пароль" minlength="6" required>
+          <button type="submit" class="btn">Створити акаунт</button>
+          <p class="msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="about" class="light">
+    <div class="wrap reveal">
+      <p class="logo">CAPSULE<br>STUDIO</p>
+      <div class="cols">
+        <div>
+          <h3>Колекції</h3>
+          <a href="#">Базовий гардероб</a>
+          <a href="#">Сезонні капсули</a>
+          <a href="#">Аксесуари</a>
+          <a href="#">Гід по стилю</a>
+        </div>
+        <div>
+          <h3>Сервіси</h3>
+          <a href="#">Конструктор капсули</a>
+          <a href="#">Планер на тиждень</a>
+          <a href="#">Стиліст-консультант</a>
+          <a href="#">Примірний зал</a>
+        </div>
+        <div>
+          <h3>Інформація</h3>
+          <a href="#">Доставка та оплата</a>
+          <a href="#">Правила догляду</a>
+          <a href="#">Гід по розмірах</a>
+          <a href="#">Журнал / Блог</a>
+        </div>
+        <div>
+          <h3>Про нас</h3>
+          <a href="#">Філософія</a>
+          <a href="#">Преса про нас</a>
+          <a href="#">Сталість</a>
+          <a href="#">Події та шоуруми</a>
+        </div>
+        <div>
+          <h3>Клієнтам</h3>
+          <a href="#">Персональний пошив</a>
+          <a href="#">Капсула для офісу</a>
+          <a href="#">Вечірні образи</a>
+          <a href="#">Подарункові карти</a>
+        </div>
+      </div>
+      <small>© 2026 Capsule Studio. Всі права захищені.</small>
+    </div>
+  </footer>
+
+  <!-- Перемикач теми в 1 рядок атрибута -->
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const btn = document.getElementById("themeToggle");
+      const saved = localStorage.getItem("capsule_theme");
+      if (saved === "light" || saved === "dark") {
+        root.setAttribute("data-theme", saved);
+      }
+      btn?.addEventListener("click", () => {
+        const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        localStorage.setItem("capsule_theme", next);
+      });
+    })();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>

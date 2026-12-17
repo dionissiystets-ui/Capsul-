@@ -1,0 +1,152 @@
+/* =========================================================
+   РІВЕНЬ 1: ПЕРВИННІ ТОКЕНИ (Primitives)
+   Базова палітра, типографіка, відступи, радіуси, тіні
+   ========================================================= */
+:root {
+  /* Палітра */
+  --color-espresso-950: #161110;
+  --color-espresso-900: #231b19;
+  --color-espresso-800: #2b211f;
+  --color-espresso-700: #382a28;
+  --color-espresso-600: #4a342e;
+  --color-espresso-500: #6a4a40;
+
+  --color-sand-400: #c3a393;
+  --color-sand-300: #d7c5b9;
+  --color-sand-200: #e9d9d0;
+  --color-sand-100: #f4e7df;
+  --color-cream-50: #f8f0eb;
+  --color-white: #ffffff;
+
+  --color-alpha-light-10: rgba(255, 255, 255, 0.12);
+  --color-alpha-light-20: rgba(255, 255, 255, 0.2);
+  --color-alpha-light-30: rgba(255, 255, 255, 0.3);
+  --color-alpha-dark-15: rgba(35, 27, 25, 0.15);
+  --color-alpha-dark-40: rgba(0, 0, 0, 0.4);
+  --color-header-dark: rgba(35, 27, 25, 0.91);
+  --color-header-light: rgba(248, 240, 235, 0.92);
+  --color-glow-sand: rgba(195, 163, 147, 0.2);
+
+  /* Шрифти */
+  --font-display: "Cormorant Garamond", serif;
+  --font-body: "Commissioner", sans-serif;
+
+  /* Вага шрифтів */
+  --weight-light: 300;
+  --weight-medium: 500;
+
+  /* Кеглі */
+  --fs-hero: clamp(2.2rem, 6vw, 4.6rem);
+  --fs-h2: clamp(1.9rem, 4vw, 3.2rem);
+  --fs-h3: 1.25rem;
+  --fs-logo: 1.3rem;
+  --fs-body: 1rem;
+  --fs-sm: 0.85rem;
+  --fs-xs: 0.75rem;
+  --fs-2xs: 0.68rem;
+  --fs-burger: 1.8rem;
+
+  /* Міжрядковий інтервал */
+  --lh-none: 1;
+  --lh-tight: 1.1;
+  --lh-snug: 1.45;
+  --lh-relaxed: 1.7;
+
+  /* Відступи (Spacing) */
+  --space-1: 4px;
+  --space-2: 6px;
+  --space-3: 10px;
+  --space-4: 12px;
+  --space-5: 14px;
+  --space-6: 18px;
+  --space-7: 22px;
+  --space-8: 26px;
+  --space-9: 30px;
+  --space-10: 48px;
+  --space-11: 50px;
+  --space-12: 80px;
+  --space-13: 100px;
+
+  /* Радіуси */
+  --radius-xs: 6px;
+  --radius-md: 18px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Розміри макета */
+  --container-max: 1200px;
+  --container-inline: 92%;
+  --hero-max: 760px;
+  --hero-p-max: 480px;
+  --hero-min-h: 560px;
+  --build-sub-max: 240px;
+  --auth-form-w: 420px;
+  --thumb-w: 44px;
+  --thumb-h: 30px;
+  --icon-btn-size: 36px;
+  --progress-h: 3px;
+
+  /* Тіні та анімації */
+  --shadow-btn: 0 10px 24px var(--color-alpha-dark-40);
+  --shadow-form: 0 0 50px var(--color-glow-sand);
+  --ease-fast: 0.25s;
+  --ease-base: 0.35s;
+  --ease-slow: 0.8s;
+
+  /* =========================================================
+     РІВЕНЬ 2: СЕМАНТИЧНІ ТОКЕНИ (Тема за замовчуванням: dark)
+     Посилаються виключно на первинні токени вище
+     ========================================================= */
+  --bg-page: var(--color-espresso-900);
+  --bg-surface: var(--color-espresso-800);
+  --bg-section-alt: var(--color-sand-200);
+  --bg-header-scrolled: var(--color-header-dark);
+  --bg-nav-mobile: var(--color-espresso-900);
+  --bg-control: var(--color-espresso-600);
+  --bg-control-hover: var(--color-espresso-500);
+  --bg-control-active: var(--color-sand-200);
+  --bg-thumb: var(--color-espresso-700);
+
+  --text-primary: var(--color-cream-50);
+  --text-on-alt: var(--color-espresso-900);
+  --text-on-active: var(--color-espresso-900);
+  --text-accent: var(--color-sand-400);
+  --text-on-hero: var(--color-cream-50);
+
+  --border-subtle: var(--color-alpha-light-20);
+  --border-strong: var(--color-alpha-light-30);
+  --border-accent: var(--color-sand-400);
+  --border-on-alt: var(--color-alpha-dark-15);
+
+  --focus-ring: var(--color-sand-400);
+  --accent-progress: var(--color-sand-400);
+}
+
+/* =========================================================
+   СВІТЛА ТЕМА (перемикається одним атрибутом data-theme="light")
+   ========================================================= */
+[data-theme="light"] {
+  --bg-page: var(--color-cream-50);
+  --bg-surface: var(--color-sand-100);
+  --bg-section-alt: var(--color-sand-200);
+  --bg-header-scrolled: var(--color-header-light);
+  --bg-nav-mobile: var(--color-cream-50);
+  --bg-control: var(--color-espresso-600);
+  --bg-control-hover: var(--color-espresso-500);
+  --bg-control-active: var(--color-cream-50);
+  --bg-thumb: var(--color-sand-300);
+
+  --text-primary: var(--color-espresso-900);
+  --text-on-alt: var(--color-espresso-900);
+  --text-on-active: var(--color-espresso-900);
+  --text-accent: var(--color-espresso-600);
+  --text-on-hero: var(--color-cream-50);
+
+  --border-subtle: var(--color-alpha-dark-15);
+  --border-strong: var(--color-espresso-600);
+  --border-accent: var(--color-espresso-600);
+  --border-on-alt: var(--color-alpha-dark-15);
+
+  --focus-ring: var(--color-espresso-600);
+  --accent-progress: var(--color-espresso-600);
+}
